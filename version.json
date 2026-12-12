@@ -8,7 +8,8 @@
         "Basic shapes: box, ellipse, triangle, polygon, star and speech bubble, with rounded corners and fills",
         "Open picture files (TIFF, JPEG, PNG, BMP) as drawings",
         "Open a drawing from the clipboard",
-        "Compare two revisions of a drawing"
+        "Compare two revisions of a drawing",
+        "Review round trip: start from a review web page and send sketches back as requests (not yet switched on in this build)"
       ]
     },
     {
