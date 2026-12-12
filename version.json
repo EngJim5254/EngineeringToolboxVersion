@@ -1,6 +1,16 @@
 {
-  "latest": "0.2.0",
+  "latest": "0.2.1",
   "releases": [
+    {
+      "version": "0.2.1",
+      "released_at": "2026-12-12T14:55:00Z",
+      "notes": [
+        "Basic shapes: box, ellipse, triangle, polygon, star and speech bubble, with rounded corners and fills",
+        "Open picture files (TIFF, JPEG, PNG, BMP) as drawings",
+        "Open a drawing from the clipboard",
+        "Compare two revisions of a drawing"
+      ]
+    },
     {
       "version": "0.2.0",
       "released_at": "2026-12-03T19:51:00Z",
